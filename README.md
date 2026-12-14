@@ -1,6 +1,6 @@
 # SINGLE_STAGE_AMPLIFIER-
-## REG NUM :
-## NAME :
+## REG NUM : 212229370001
+## NAME : Kristina R Katherin
 ## EXPERIMENT 4: Design a CMOS Single Stage Amplifier and findout the DC and OP analysis.
 
 ## Aim:
@@ -54,6 +54,7 @@ Net list and Run in the simulation window to start the Simulation.
 When simulation finishes,the DC plots automatically will be poppedup along file.
 
 ## Waveform:
+<img width="1344" height="756" alt="4" src="https://github.com/user-attachments/assets/0d54f176-caba-45b3-8396-82764089430d" />
 
 
 ## RESULTS:
