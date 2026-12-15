@@ -1,5 +1,5 @@
 # SINGLE_STAGE_AMPLIFIER-
-## REG NUM : 212229370001
+## REG NUM : 212226370001
 ## NAME : Kristina R Katherin
 ## EXPERIMENT 4: Design a CMOS Single Stage Amplifier and findout the DC and OP analysis.
 
